@@ -26,10 +26,10 @@ services:
       - UNSLOTH_ENABLE_CCE=0
       - TORCHDYNAMO_DISABLE=1
     # GPU 설정 — GPU가 없어도 에러 없이 CPU로 실행됨
-     deploy:
-       resources:
-         reservations:
-           devices:
-             - driver: nvidia
-               count: all
-               capabilities: [gpu]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
